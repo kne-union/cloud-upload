@@ -1,0 +1,17 @@
+{
+  "isFull": false,
+  "list": [
+    {
+      "title": "cloudUpload",
+      "description": "选择文件，申请上传后直传到 contracts/2026，并显示进度和文件记录",
+      "code": "./base.js",
+      "scope": [
+        {
+          "name": "_CloudUpload",
+          "packageName": "@kne/current-lib_cloud-upload",
+          "importStatement": "import * as _CloudUpload from \"@kne/cloud-upload\""
+        }
+      ]
+    }
+  ]
+}
